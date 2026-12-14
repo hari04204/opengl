@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/hari/workspace/opengl/out",
+  "command": "/usr/bin/cc  -I/home/hari/workspace/opengl/external/glad/include -std=gnu99 -o CMakeFiles/glad.dir/external/glad/src/glad.c.o -c /home/hari/workspace/opengl/external/glad/src/glad.c",
+  "file": "/home/hari/workspace/opengl/external/glad/src/glad.c",
+  "output": "CMakeFiles/glad.dir/external/glad/src/glad.c.o"
+},
+{
+  "directory": "/home/hari/workspace/opengl/out",
+  "command": "/usr/bin/c++  -I/home/hari/workspace/opengl/external/glad/include -std=gnu++17 -o CMakeFiles/learnopengl.dir/src/main.cpp.o -c /home/hari/workspace/opengl/src/main.cpp",
+  "file": "/home/hari/workspace/opengl/src/main.cpp",
+  "output": "CMakeFiles/learnopengl.dir/src/main.cpp.o"
+}
+]
