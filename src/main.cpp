@@ -2,6 +2,8 @@
 #include <GLFW/glfw3.h>
 #include <iostream>
 
+void frame_buffer_size_callback(GLFWwindow* window, int width, int height); 
+
 int main() {
   std::cout << "Hi" << std::endl;
   glfwInit();
@@ -24,5 +26,18 @@ int main() {
     return -1;
   }
 
+	glViewport(0, 0, 800, 600);
+
+	glfwSetFramebufferSizeCallback(window, frame_buffer_size_callback);
+
+	while(!glfwWindowShouldClose(window)){
+		glfwSwapBuffers(window);
+		glfwPollEvents();
+	}
+
   return 0;
+}
+
+void frame_buffer_size_callback(GLFWwindow* window, int width, int height){
+	glViewport(0, 0, width, height);
 }
