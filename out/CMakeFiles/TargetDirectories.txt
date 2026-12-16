@@ -1,4 +1,0 @@
-/home/hari/workspace/opengl/out/CMakeFiles/glad.dir
-/home/hari/workspace/opengl/out/CMakeFiles/learnopengl.dir
-/home/hari/workspace/opengl/out/CMakeFiles/edit_cache.dir
-/home/hari/workspace/opengl/out/CMakeFiles/rebuild_cache.dir
