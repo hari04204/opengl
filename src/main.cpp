@@ -2,7 +2,12 @@
 #include <GLFW/glfw3.h>
 #include <iostream>
 
-void frame_buffer_size_callback(GLFWwindow* window, int width, int height); 
+void frame_buffer_size_callback(GLFWwindow *window, int width, int height);
+void processInput(GLFWwindow *window) {
+  if (glfwGetKey(window, GLFW_KEY_ESCAPE) == GLFW_PRESS) {
+    glfwSetWindowShouldClose(window, true);
+  }
+}
 
 int main() {
   std::cout << "Hi" << std::endl;
@@ -26,19 +31,26 @@ int main() {
     return -1;
   }
 
-	glViewport(0, 0, 800, 600);
+  glViewport(0, 0, 800, 600);
 
-	glfwSetFramebufferSizeCallback(window, frame_buffer_size_callback);
+  glfwSetFramebufferSizeCallback(window, frame_buffer_size_callback);
 
-	while(!glfwWindowShouldClose(window)){
-		glfwSwapBuffers(window);
-		glfwPollEvents();
-	}
+  while (!glfwWindowShouldClose(window)) {
+		processInput(window);
 
-	glfwTerminate();
+		//rendering commands here
+
+		glClearColor(0.2f,0.3f,0.3f,1.0f);
+		glClear(GL_COLOR_BUFFER_BIT);
+
+    glfwSwapBuffers(window);
+    glfwPollEvents();
+  }
+
+  glfwTerminate();
   return 0;
 }
 
-void frame_buffer_size_callback(GLFWwindow* window, int width, int height){
-	glViewport(0, 0, width, height);
+void frame_buffer_size_callback(GLFWwindow *window, int width, int height) {
+  glViewport(0, 0, width, height);
 }
